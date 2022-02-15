@@ -1,18 +1,20 @@
 We are team jazz Fish!
 
-Members:
+**Team Members:**
+* Finn Haddon (fth245)
+* Alexander Tan (at39782)
+* Zulima Ike (zmi69)
+* Alysia Sherer (ans4762)
+* Joseph Huynh (jvh532)
 
-Finn Haddon 
-fth245
+**Collaboration tools:**
+* Github
+* Google Docs/Drive
+* Discord
 
-Alexander Tan 
-at39782
+**Choice of tools and approach:**
+* Python 
+* Javascript
+* React
+* MongoDB
 
-Zulima Ike
-zmi69
-
-Alysia Sherer
-ans4762
-
-Joseph Huynh
-jvh532
