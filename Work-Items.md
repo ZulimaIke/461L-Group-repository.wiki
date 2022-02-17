@@ -22,6 +22,10 @@
 * Hardware checkout
 * Hardware check-in
 * Hardware resource status monitoring
+* Secure storage of login data
+* Encryption of login credentials
+* User-friendly login page
+* Access to existing projects
 
 **Technical debt:**
 * Feature incompatibility
