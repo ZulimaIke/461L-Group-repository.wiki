@@ -15,6 +15,7 @@
 * MongoDB
 * Software development life cycle
 
+
 **User Stories:**
 * Users ability to create user projects
 * Hardware resource management
@@ -26,6 +27,7 @@
 * Encryption of login credentials
 * User-friendly login page
 * Access to existing projects
+
 
 **Technical debt:**
 * Feature incompatibility
