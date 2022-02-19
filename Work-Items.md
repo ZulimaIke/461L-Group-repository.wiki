@@ -14,6 +14,8 @@
 * Reach Props
 * MongoDB
 * Software development life cycle
+* Webhosting
+* Frontend-Styling
 
 
 **User Stories:**
